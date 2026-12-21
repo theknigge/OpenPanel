@@ -20,10 +20,10 @@ var defaultBindRegex = regexp.MustCompile(`default_bind\s+([\d.]+)`)
 
 var httpClient = &http.Client{Timeout: time.Second}
 
-// FetchPublicIP tries two IP-echo services, then Caddy's default_bind, then "Unknown". Cached for 1h.
+// FetchPublicIP tries two third-party IP-echo services, then Caddy's default_bind, then "Unknown". Cached for 1h.
 func FetchPublicIP(ctx context.Context, c *cache.Cache) string {
 	ip, _ := cache.Memoize(ctx, c, "app.fetch_public_ip", time.Hour, func() (string, error) {
-		urls := []string{"https://ip.openpanel.com", "https://ifconfig.me/ip"}
+		urls := []string{"https://ifconfig.me/ip", "https://api.ipify.org"}
 		for _, url := range urls {
 			if ip, ok := fetchIPFrom(url); ok {
 				return ip, nil

@@ -29,11 +29,11 @@ import (
 
 const (
 	screenshotCacheDir     = "/etc/openpanel/wordpress/screenshots"
-	screenshotFallbackAPI  = "https://api.openpanel.com/screenshots"
+	screenshotFallbackAPI  = "" // no hosted fallback in this fork, set `screenshots` in the panel config to your own API
 	screenshotFetchTimeout = 25 * time.Second // heavy sites take 10-15s on the API
 )
 
-// screenshotAPIBase resolves the `screenshots` config value: a configured, non-"local" value is used as-is; anything else (unset or "local", the old local-Playwright selector) falls back to OpenPanel's hosted API.
+// screenshotAPIBase resolves the `screenshots` config value: a configured, non-"local" value is used as-is; anything else (unset or "local", the old local-Playwright selector) is empty (screenshots off).
 func screenshotAPIBase(a *appctx.App) string {
 	setting := strings.TrimSpace(a.Config.Get("screenshots", ""))
 	if setting != "" && setting != "local" {
@@ -83,7 +83,11 @@ func blankScreenshot(data []byte) bool {
 
 // fetchAndCacheScreenshot fetches the API's {"base64": "..."} envelope, decodes it, and writes the PNG to the local cache.
 func fetchAndCacheScreenshot(ctx context.Context, a *appctx.App, domain string) error {
-	apiURL := screenshotAPIBase(a) + "/" + domain
+	base := screenshotAPIBase(a)
+	if base == "" {
+		return errors.New("screenshots are not configured")
+	}
+	apiURL := base + "/" + domain
 	// the API loads the site from this server's IP, so it works before DNS points here, older APIs ignore it
 	if ip := screenshotServerIP(ctx, a, domain); ip != "" {
 		apiURL += "?ip=" + url.QueryEscape(ip)

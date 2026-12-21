@@ -298,7 +298,7 @@ func getDedicatedOrSharedIP(ctx context.Context, currentUsername string) string 
 	if publicIPCache.ip != "" && time.Since(publicIPCache.at) < publicIPTTL {
 		return publicIPCache.ip
 	}
-	out, err := exec.CommandContext(ctx, "curl", "-4", "https://ip.openpanel.com").Output()
+	out, err := exec.CommandContext(ctx, "curl", "-4", "https://ifconfig.me/ip").Output()
 	if err != nil {
 		return "mail.example.com"
 	}

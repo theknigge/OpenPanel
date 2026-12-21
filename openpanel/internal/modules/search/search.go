@@ -58,7 +58,7 @@ func gateFor(what string) (required []string, ok bool) {
 }
 
 func isEnterprise(a *appctx.App) bool {
-	return strings.HasPrefix(a.LicenseKey, "enterprise")
+	return a.IsEnterprise()
 }
 
 func writeJSONError(w http.ResponseWriter, status int, msg string) {

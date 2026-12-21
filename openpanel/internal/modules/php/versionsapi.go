@@ -90,7 +90,10 @@ func (v VersionInfo) released(now time.Time) bool {
 	return v.ReleaseDate <= now.Format("2006-01-02")
 }
 
-// fetchPHPVersionsAPI maintains a 3-day disk cache of https://api.openpanel.com/php-versions/, used by settings.html to badge each installed version (latest/next/future/EOL/secure)
+// phpVersionsAPIURL is left empty on purpose, set it to your own endpoint to get the version badges
+var phpVersionsAPIURL = ""
+
+// fetchPHPVersionsAPI maintains a 3-day disk cache of phpVersionsAPIURL (empty in this fork, so no request leaves the server), used by settings.html to badge each installed version (latest/next/future/EOL/secure)
 func fetchPHPVersionsAPI(ctx context.Context) map[string]VersionInfo {
 	if info, err := tenantfs.Stat(phpAPIVersionsFile); err == nil {
 		if time.Since(info.ModTime()) < phpAPIVersionsTTL {
@@ -100,8 +103,12 @@ func fetchPHPVersionsAPI(ctx context.Context) map[string]VersionInfo {
 		}
 	}
 
+	if phpVersionsAPIURL == "" {
+		return map[string]VersionInfo{}
+	}
+
 	client := &http.Client{Timeout: 3 * time.Second}
-	req, err := http.NewRequestWithContext(ctx, http.MethodGet, "https://api.openpanel.com/php-versions/", nil)
+	req, err := http.NewRequestWithContext(ctx, http.MethodGet, phpVersionsAPIURL, nil)
 	if err != nil {
 		return map[string]VersionInfo{}
 	}

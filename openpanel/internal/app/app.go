@@ -43,7 +43,6 @@ type App struct {
 	enabledModuleSet map[string]bool
 
 	LicenseKey   string
-	LicenseValid bool
 
 	ForceDomain string
 	ForcePort   string
@@ -127,8 +126,6 @@ func New() (*App, error) {
 		AvatarType:              cfg.Get("avatar_type", "letter"),
 		TwofaEnforce:            cfg.Get("twofa_enforce", "") == "yes",
 	}
-
-	a.LicenseValid = a.checkLicenseStartup(context.Background())
 
 	return a, nil
 }

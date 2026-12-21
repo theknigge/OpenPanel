@@ -9,7 +9,7 @@ import (
 )
 
 const (
-	defaultDocsURL   = "https://openpanel.com/llms-full.txt"
+	defaultDocsURL   = "" // no upstream docs download in this fork, set ai_docs_url to use one
 	defaultName      = "AI Assistant"
 	defaultMaxTokens = 2048
 	defaultLimit     = 100

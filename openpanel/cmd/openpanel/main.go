@@ -116,7 +116,7 @@ func main() {
 		log.Fatalf("BOOTSTRAP - failed to load embedded static assets: %v", err)
 	}
 	// custom code is Enterprise only, same as the old compose mounts
-	customCode := strings.HasPrefix(a.LicenseKey, "enterprise")
+	customCode := a.IsEnterprise()
 	staticAssets, err := web.NewStaticAssets(staticFS, staticOverrideDir, customCode)
 	if err != nil {
 		log.Fatalf("BOOTSTRAP - failed to load embedded static assets: %v", err)

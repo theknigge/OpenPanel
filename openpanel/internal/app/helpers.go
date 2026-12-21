@@ -291,7 +291,7 @@ func (a *App) QueryPlanDetailsByID(ctx context.Context, planID int) (PlanDetails
 			InodesLimit: inodesLimit.String, Bandwidth: bandwidth.String, MaxEmailQuota: maxEmailQuota.String,
 		}
 		// upsell offers are Enterprise-only, leave the fields unset on any other license so HasUpsell()/UpgradeMessage() stay silent regardless of what's configured in the plans table
-		if strings.HasPrefix(a.LicenseKey, "enterprise") {
+		if a.IsEnterprise() {
 			plan.UpsellPlanID = upsellPlanID.String
 			plan.UpsellPlanName = upsellPlanName.String
 			plan.UpsellURL = upsellURL.String

@@ -221,7 +221,7 @@ func sendPasswordResetEmail(a *appctx.App, ctx context.Context, t i18n.Translato
 		"ResetLink":    resetLink,
 		"Hostname":     forceDomain,
 		"LoginURL":     loginURL,
-		"IsEnterprise": strings.HasPrefix(a.LicenseKey, "enterprise"),
+		"IsEnterprise": a.IsEnterprise(),
 		"T":            t,
 	}); err != nil {
 		return err

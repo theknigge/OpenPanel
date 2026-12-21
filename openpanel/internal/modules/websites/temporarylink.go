@@ -14,7 +14,8 @@ import (
 	"gist.github.com/stefanpejcic/openpanel/internal/web"
 )
 
-const temporaryLinkFallback = "https://preview.openpanel.org/index.php"
+// no hosted fallback in this fork, set `temporary_links` in the panel config to your own service
+const temporaryLinkFallback = ""
 
 // temporaryLinkSetting reads the `temporary_links` config value, memoized for 2 hours since it's rarely changed
 func temporaryLinkSetting(ctx context.Context, a *appctx.App) string {
@@ -32,6 +33,9 @@ func temporaryLinkForDomain(ctx context.Context, a *appctx.App, currentUsername,
 		link := temporaryLinkSetting(ctx, a)
 		if link == "" {
 			link = temporaryLinkFallback
+		}
+		if link == "" {
+			return map[string]any{"error": "temporary links are not configured"}, nil
 		}
 
 		form := url.Values{"domain": {domain}, "ip": {serverIP}}

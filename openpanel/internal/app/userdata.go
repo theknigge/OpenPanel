@@ -286,7 +286,7 @@ func (a *App) InjectData(ctx context.Context, userID int) (map[string]any, error
 		"user_upsell_allowed": upsellAllowed,
 		"upsell_plan_name":    plan.UpsellPlanName,
 		"upsell_url":          plan.UpsellURL,
-		"is_enterprise":       strings.HasPrefix(a.LicenseKey, "enterprise"),
+		"is_enterprise":       a.IsEnterprise(),
 	}, nil
 }
 

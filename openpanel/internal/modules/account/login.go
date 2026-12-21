@@ -145,7 +145,7 @@ func basePageData(a *appctx.App, r *http.Request, t i18n.Translator) loginPageDa
 		Favicon:          a.Config.Get("favicon", ""),
 		PasswordReset:    a.Config.Get("password_reset", "yes"),
 		LoginLayout:      a.Config.Get("login_layout", "card"),
-		IsEnterprise:     strings.HasPrefix(a.LicenseKey, "enterprise"),
+		IsEnterprise:     a.IsEnterprise(),
 		CaptchaProvider:  widget.Provider,
 		CaptchaFieldName: widget.FieldName,
 		CaptchaSiteKey:   widget.SiteKey,

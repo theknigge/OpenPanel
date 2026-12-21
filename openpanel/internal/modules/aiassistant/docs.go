@@ -64,6 +64,9 @@ var docs = &docStore{httpGet: fetchURL, cachePath: docsCachePath}
 
 // get returns the index, refreshing it from the url once a day and falling back to the on-disk copy when the fetch fails
 func (d *docStore) get(ctx context.Context, url string) *docIndex {
+	if url == "" {
+		return nil
+	}
 	d.mu.Lock()
 	defer d.mu.Unlock()
 
