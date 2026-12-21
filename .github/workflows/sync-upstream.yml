@@ -1,0 +1,89 @@
+name: Sync upstream
+
+# every monday, merges stefanpejcic/OpenPanel into upstream-sync and opens a pull request
+# SYNC_TOKEN (optional secret, a personal token with repo + workflow) makes the pull request run the other workflows too
+on:
+  schedule:
+    - cron: "0 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: sync-upstream
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.SYNC_TOKEN || github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          token: ${{ secrets.SYNC_TOKEN || github.token }}
+
+      - name: Merge upstream
+        id: merge
+        run: |
+          git config user.name "fork-sync"
+          git config user.email "fork-sync@users.noreply.github.com"
+          bash .github/scripts/sync-upstream.sh
+
+      - uses: actions/setup-go@v5
+        if: steps.merge.outputs.status == 'merged'
+        with:
+          go-version: "stable"
+          check-latest: true
+          cache-dependency-path: openpanel/go.sum
+
+      - name: Fork guard
+        id: guard
+        if: steps.merge.outputs.status == 'merged'
+        continue-on-error: true
+        run: bash .github/scripts/fork-guard.sh 2>&1 | tee /tmp/guard.log; exit "${PIPESTATUS[0]}"
+
+      - name: Build and vet
+        id: build
+        if: steps.merge.outputs.status == 'merged'
+        continue-on-error: true
+        working-directory: openpanel
+        run: go build ./... && go vet ./... 2>&1 | tee /tmp/build.log; exit "${PIPESTATUS[0]}"
+
+      - name: Push and open the pull request
+        if: steps.merge.outputs.status == 'merged'
+        run: |
+          git push --force origin upstream-sync
+          g="${{ steps.guard.outcome }}"; b="${{ steps.build.outcome }}"
+          title="Upstream OpenPanel ${{ steps.merge.outputs.upstream_sha }} (${{ steps.merge.outputs.behind }} commits)"
+          [ "$g" = success ] || title="[guard failed] $title"
+          [ "$b" = success ] || title="[build failed] $title"
+          {
+            echo "Automatic merge of upstream OpenPanel."
+            echo
+            echo "- Fork guard: **$g**"
+            echo "- Build and vet: **$b**"
+            if [ "$g" != success ]; then echo; echo "Guard output:"; echo '```'; head -c 6000 /tmp/guard.log; echo '```'; fi
+            if [ "$b" != success ]; then echo; echo "Build output:"; echo '```'; tail -c 6000 /tmp/build.log; echo '```'; fi
+            echo
+            echo "A failed guard means upstream brought licence gating or a call to openpanel.com back, fix it in this branch before merging."
+          } > /tmp/body.md
+          n=$(gh pr list --head upstream-sync --state open --json number -q '.[0].number')
+          if [ -n "$n" ]; then
+            gh pr edit "$n" --title "$title" --body-file /tmp/body.md
+          else
+            gh pr create --base main --head upstream-sync --title "$title" --body-file /tmp/body.md
+          fi
+
+      - name: Open an issue when the merge needs a human
+        if: steps.merge.outputs.status == 'conflict'
+        run: |
+          t="Upstream sync: merge conflicts"
+          if [ -z "$(gh issue list --state open --search "$t in:title" --json number -q '.[0].number')" ]; then
+            { echo "The weekly upstream merge has conflicts in:"; echo; echo '```'; echo "${{ steps.merge.outputs.conflicts }}"; echo '```'; echo; echo "Merge upstream/main by hand, then the next run continues from there."; } > /tmp/issue.md
+            gh issue create --title "$t" --body-file /tmp/issue.md
+          fi

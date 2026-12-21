@@ -261,7 +261,7 @@ detect_os_and_package_manager() {
 
 get_server_ipv4() {
     local ip
-    ip=$(curl --silent --max-time 2 -4 "https://ip.openpanel.com" || curl --silent --max-time 2 -4 "https://ifconfig.me/ip")
+    ip=$(curl --silent --max-time 2 -4 "https://ifconfig.me/ip" || curl --silent --max-time 2 -4 "https://api.ipify.org")
     [[ -z "$ip" ]] && ip=$(ip -4 addr show scope global | grep -oP '(?<=inet\s)\d+(\.\d+){3}' | head -n1)
     [[ "$ip" =~ ^([0-9]{1,3}\.){3}[0-9]{1,3}$ ]] || warn "Could not determine a valid public IPv4 address."
     SERVER_IPV4_ADDRESS="$ip"
@@ -269,14 +269,8 @@ get_server_ipv4() {
 
 set_panel_version() {
     if [[ "$CUSTOM_VERSION" == false ]]; then
-        local response api_version
-        response=$(curl --max-time 1 -4 -s "https://api.openpanel.com/v2/statistics/" || true)
-        api_version=$(echo "$response" | grep -oP '"latest_version":"\K[^"]+' || true)
+        # no version lookup at openpanel.com in this fork, the version this script ships with is used
         PANEL_VERSION="$DEFAULT_PANEL_VERSION"
-        # whichever is newer wins, the api or the version this script ships with
-        if [[ "$api_version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
-            PANEL_VERSION=$(printf '%s\n%s\n' "$api_version" "$DEFAULT_PANEL_VERSION" | sort -V | tail -n1)
-        fi
     fi
 }
 

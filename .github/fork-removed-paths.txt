@@ -1,0 +1,4 @@
+# paths this fork deleted on purpose, the upstream sync drops them again after every merge
+website
+.claude/skills/release-version
+.github/scripts/update_changelog.py

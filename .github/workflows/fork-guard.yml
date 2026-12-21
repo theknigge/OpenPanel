@@ -1,0 +1,31 @@
+name: Fork guard
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: No licence gating and no calls to openpanel.com
+        run: bash .github/scripts/fork-guard.sh
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "stable"
+          check-latest: true
+          cache-dependency-path: openpanel/go.sum
+
+      - name: Build and vet
+        working-directory: openpanel
+        run: |
+          go build ./...
+          go vet ./...
