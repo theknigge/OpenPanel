@@ -24,6 +24,7 @@ git merge --no-ff --no-commit "$UP_SHA" >/tmp/sync-merge.log 2>&1 || true
 
 # what the fork deleted stays deleted, also files upstream added there
 while IFS= read -r p; do
+  p=${p%$'\r'}
   case "$p" in ''|'#'*) continue ;; esac
   git rm -r -q -f --ignore-unmatch -- "$p" >/dev/null 2>&1 || true
 done < .github/fork-removed-paths.txt
