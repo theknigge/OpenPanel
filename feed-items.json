@@ -1,5 +1,344 @@
 [
 {
+"key": "CVE-2026-93603|flowiseai/flowise:latest|vm2",
+"id": "CVE-2026-93603",
+"component": "flowiseai/flowise:latest",
+"source": "trivy",
+"title": "vm2: vm2 before 3.12.1 Sandbox Escape RCE via Non-Strict Host Function",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "vm2",
+"installed": "3.11.2",
+"fixed": "3.12.1",
+"detail": "vm2 3.11.2, fixed in 3.12.1",
+"url": "https://avd.aquasec.com/nvd/cve-2026-93603",
+"published": "2026-09-18T14:19:12.003Z",
+"aliases": [],
+"first_seen": "2026-12-23T12:24:35+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-93606|flowiseai/flowise:latest|vm2",
+"id": "CVE-2026-93606",
+"component": "flowiseai/flowise:latest",
+"source": "trivy",
+"title": "vm2: vm2 before 3.12.1 Sandbox Escape via Promise Symbol.species",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "vm2",
+"installed": "3.11.2",
+"fixed": "3.12.1",
+"detail": "vm2 3.11.2, fixed in 3.12.1",
+"url": "https://avd.aquasec.com/nvd/cve-2026-93606",
+"published": "2026-09-18T14:19:12.5Z",
+"aliases": [],
+"first_seen": "2026-12-23T12:24:35+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-145650|ghcr.io/umami-software/umami:postgresql-latest|pnpm",
+"id": "CVE-2026-145650",
+"component": "ghcr.io/umami-software/umami:postgresql-latest",
+"source": "trivy",
+"title": "pnpm: pnpm from 12.0.0 before 12.10.0 Path Traversal via Global Virtual Store Version",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "pnpm",
+"installed": "12.3.4",
+"fixed": "12.10.0",
+"detail": "pnpm 12.3.4, fixed in 12.10.0",
+"url": "https://avd.aquasec.com/nvd/cve-2026-145650",
+"published": "2026-12-06T01:18:27.1Z",
+"aliases": [],
+"first_seen": "2026-12-23T12:24:35+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-59414|stirlingtools/stirling-pdf:latest|org.springframework.boot:spring-boot-security",
+"id": "CVE-2026-59414",
+"component": "stirlingtools/stirling-pdf:latest",
+"source": "trivy",
+"title": "spring-boot: Possible authorization bypass due to mismatched path normalization",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "org.springframework.boot:spring-boot-security",
+"installed": "4.1.2",
+"fixed": "4.0.10, 4.1.3",
+"detail": "org.springframework.boot:spring-boot-security 4.1.2, fixed in 4.0.10, 4.1.3",
+"url": "https://avd.aquasec.com/nvd/cve-2026-59414",
+"published": "2026-12-02T08:17:45.42Z",
+"aliases": [],
+"first_seen": "2026-12-23T12:24:35+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-grgx-h7f3-45qr|OWASP CRS",
+"id": "GHSA-grgx-h7f3-45qr",
+"aliases": [],
+"component": "OWASP CRS",
+"source": "ghsa",
+"title": "61B-261219: ReDoS in rule 933210: junk after a PHP variable function call bypasses detection at PL1",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 4.0.0, < 4.25.3",
+"4.25.3"
+],
+[
+">= 4.26.0, < 4.32.0",
+"4.32.0"
+]
+],
+"url": "https://github.com/coreruleset/coreruleset/security/advisories/GHSA-grgx-h7f3-45qr",
+"published": "2026-12-22T16:49:20Z",
+"affected": null,
+"detail": "vulnerable >= 4.0.0, < 4.25.3, fixed in 4.25.3; vulnerable >= 4.26.0, < 4.32.0, fixed in 4.32.0",
+"first_seen": "2026-12-23T12:24:35+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-4j35-h5q6-mfc4|OWASP CRS",
+"id": "GHSA-4j35-h5q6-mfc4",
+"aliases": [],
+"component": "OWASP CRS",
+"source": "ghsa",
+"title": "ReDoS in SQLi rules 942330 and 942360-942362: padding bypasses detection on ModSecurity v2 and stalls libmodsecurity3",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 4.0.0, < 4.25.3",
+"4.25.3"
+],
+[
+">= 4.26.0, < 4.32.0",
+"4.32.0"
+]
+],
+"url": "https://github.com/coreruleset/coreruleset/security/advisories/GHSA-4j35-h5q6-mfc4",
+"published": "2026-12-22T16:49:16Z",
+"affected": null,
+"detail": "vulnerable >= 4.0.0, < 4.25.3, fixed in 4.25.3; vulnerable >= 4.26.0, < 4.32.0, fixed in 4.32.0",
+"first_seen": "2026-12-23T12:24:35+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-gcqw-prm8-pp9m|OWASP CRS",
+"id": "GHSA-gcqw-prm8-pp9m",
+"aliases": [],
+"component": "OWASP CRS",
+"source": "ghsa",
+"title": "Quadratic regex in rule 941310 lets a long run of `<` pin a worker at PL1",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 4.0.0, < 4.25.3",
+"4.25.3"
+],
+[
+">= 4.26.0, < 4.32.0",
+"4.32.0"
+]
+],
+"url": "https://github.com/coreruleset/coreruleset/security/advisories/GHSA-gcqw-prm8-pp9m",
+"published": "2026-12-22T16:49:11Z",
+"affected": null,
+"detail": "vulnerable >= 4.0.0, < 4.25.3, fixed in 4.25.3; vulnerable >= 4.26.0, < 4.32.0, fixed in 4.32.0",
+"first_seen": "2026-12-23T12:24:35+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-pp34-c549-grgj|OWASP CRS",
+"id": "GHSA-pp34-c549-grgj",
+"aliases": [],
+"component": "OWASP CRS",
+"source": "ghsa",
+"title": "Trailing backslash or colon (NTFS alternate data stream) bypasses file upload extension checks",
+"severity": "MEDIUM",
+"ranges": [
+[
+"< 4.25.3",
+"4.25.3"
+],
+[
+">= 4.26.0, < 4.32.0",
+"4.32.0"
+]
+],
+"url": "https://github.com/coreruleset/coreruleset/security/advisories/GHSA-pp34-c549-grgj",
+"published": "2026-12-22T16:49:07Z",
+"affected": null,
+"detail": "vulnerable < 4.25.3, fixed in 4.25.3; vulnerable >= 4.26.0, < 4.32.0, fixed in 4.32.0",
+"first_seen": "2026-12-23T12:24:35+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-xf3w-pvhr-9rj8|OWASP CRS",
+"id": "GHSA-xf3w-pvhr-9rj8",
+"aliases": [],
+"component": "OWASP CRS",
+"source": "ghsa",
+"title": "K3W-260927 / 1AF-261004: ReDoS in Unix and Windows RCE prefix regex-assembly includes",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 4.0.0, < 4.25.3",
+"4.25.3"
+],
+[
+">= 4.26.0, < 4.32.0",
+"4.32.0"
+]
+],
+"url": "https://github.com/coreruleset/coreruleset/security/advisories/GHSA-xf3w-pvhr-9rj8",
+"published": "2026-12-22T16:49:02Z",
+"affected": null,
+"detail": "vulnerable >= 4.0.0, < 4.25.3, fixed in 4.25.3; vulnerable >= 4.26.0, < 4.32.0, fixed in 4.32.0",
+"first_seen": "2026-12-23T12:24:35+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-xx7v-85hc-25x7|OWASP CRS",
+"id": "GHSA-xx7v-85hc-25x7",
+"aliases": [],
+"component": "OWASP CRS",
+"source": "ghsa",
+"title": "61B-261219: ReDoS in rule 934200: a padded template tag before an SSTI payload bypasses detection at PL1",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 4.26.0, < 4.32.0",
+"4.32.0"
+]
+],
+"url": "https://github.com/coreruleset/coreruleset/security/advisories/GHSA-xx7v-85hc-25x7",
+"published": "2026-12-22T16:46:41Z",
+"affected": null,
+"detail": "vulnerable >= 4.26.0, < 4.32.0, fixed in 4.32.0",
+"first_seen": "2026-12-23T12:24:35+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-2f4p-gfgj-6xh8|OWASP CRS",
+"id": "GHSA-2f4p-gfgj-6xh8",
+"aliases": [],
+"component": "OWASP CRS",
+"source": "ghsa",
+"title": "RWY-261113: 901181 XML attribute gate removes attribute inspection from the 944 Java rules on LTS",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 4.25.1, < 4.25.3",
+"4.25.3"
+]
+],
+"url": "https://github.com/coreruleset/coreruleset/security/advisories/GHSA-2f4p-gfgj-6xh8",
+"published": "2026-12-22T16:46:40Z",
+"affected": null,
+"detail": "vulnerable >= 4.25.1, < 4.25.3, fixed in 4.25.3",
+"first_seen": "2026-12-23T12:24:35+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-r5qm-vwh2-5phm|OWASP CRS",
+"id": "GHSA-r5qm-vwh2-5phm",
+"aliases": [],
+"component": "OWASP CRS",
+"source": "ghsa",
+"title": "CPU exhaustion in CRS rule 942190: the time to reach SecPcreMatchLimit grows with the limit",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 4.0.0, < 4.25.3",
+"4.25.3"
+],
+[
+">= 4.26.0, < 4.32.0",
+"4.32.0"
+]
+],
+"url": "https://github.com/coreruleset/coreruleset/security/advisories/GHSA-r5qm-vwh2-5phm",
+"published": "2026-12-22T16:46:38Z",
+"affected": null,
+"detail": "vulnerable >= 4.0.0, < 4.25.3, fixed in 4.25.3; vulnerable >= 4.26.0, < 4.32.0, fixed in 4.32.0",
+"first_seen": "2026-12-23T12:24:35+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-xgw6-x86j-693f|OWASP CRS",
+"id": "GHSA-xgw6-x86j-693f",
+"aliases": [],
+"component": "OWASP CRS",
+"source": "ghsa",
+"title": "3WN-260127: Collection Variable Chain Bypass Pattern",
+"severity": "CRITICAL",
+"ranges": [
+[
+">= 4.0.0, < 4.25.3",
+"4.25.3"
+],
+[
+">= 4.26.0, < 4.32.0",
+"4.32.0"
+]
+],
+"url": "https://github.com/coreruleset/coreruleset/security/advisories/GHSA-xgw6-x86j-693f",
+"published": "2026-12-22T16:46:36Z",
+"affected": null,
+"detail": "vulnerable >= 4.0.0, < 4.25.3, fixed in 4.25.3; vulnerable >= 4.26.0, < 4.32.0, fixed in 4.32.0",
+"first_seen": "2026-12-23T12:24:35+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-96g6-4x2c-2fhw|OWASP CRS",
+"id": "GHSA-96g6-4x2c-2fhw",
+"aliases": [],
+"component": "OWASP CRS",
+"source": "ghsa",
+"title": "Rule 941160 polynomial ReDoS bypasses SecPcreMatchLimit (O(n^2) on repeated \" completes with rc=-1)",
+"severity": "HIGH",
+"ranges": [
+[
+">= 4.0.0, < 4.25.3",
+"4.25.3"
+],
+[
+">= 4.26.0, < 4.32.0",
+"4.32.0"
+]
+],
+"url": "https://github.com/coreruleset/coreruleset/security/advisories/GHSA-96g6-4x2c-2fhw",
+"published": "2026-12-22T16:46:33Z",
+"affected": null,
+"detail": "vulnerable >= 4.0.0, < 4.25.3, fixed in 4.25.3; vulnerable >= 4.26.0, < 4.32.0, fixed in 4.32.0",
+"first_seen": "2026-12-23T12:24:35+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-c45g-2f24-mj29|OWASP CRS",
+"id": "GHSA-c45g-2f24-mj29",
+"aliases": [],
+"component": "OWASP CRS",
+"source": "ghsa",
+"title": "ReDoS in rule 941160 HTML tag prefix causes PCRE match-limit error and detection bypass",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 4.0.0, < 4.25.3",
+"4.25.3"
+],
+[
+">= 4.26.0, < 4.32.0",
+"4.32.0"
+]
+],
+"url": "https://github.com/coreruleset/coreruleset/security/advisories/GHSA-c45g-2f24-mj29",
+"published": "2026-12-22T16:46:25Z",
+"affected": null,
+"detail": "vulnerable >= 4.0.0, < 4.25.3, fixed in 4.25.3; vulnerable >= 4.26.0, < 4.32.0, fixed in 4.32.0",
+"first_seen": "2026-12-23T12:24:35+00:00",
+"status": "open"
+},
+{
 "key": "CVE-2026-31789|corentinth/it-tools:latest|libcrypto3",
 "id": "CVE-2026-31789",
 "component": "corentinth/it-tools:latest",
@@ -5715,145 +6054,6 @@
 ],
 "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165",
 "published": "2026-11-26T01:17:10.290",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-136716|Drupal",
-"id": "CVE-2026-136716",
-"component": "Drupal",
-"source": "nvd",
-"title": "Improper Check for Unusual or Exceptional Conditions vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.23, from 11.0.0 to 11.3.23, from 11.4.0 to 11.4.14.",
-"severity": "CRITICAL",
-"score": 9.8,
-"ranges": [
-{
-"v": "*",
-"ee": "10.6.23"
-},
-{
-"v": "*",
-"si": "11.0.0",
-"ee": "11.3.23"
-},
-{
-"v": "*",
-"si": "11.4.0",
-"ee": "11.4.14"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
-"published": "2026-11-26T01:17:10.517",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-154269|Drupal",
-"id": "CVE-2026-154269",
-"component": "Drupal",
-"source": "nvd",
-"title": "Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.24, from 11.0.0 to 11.4.15, from 11.5.0 to 11.5.1, from 12.0.0 to 12.0.1.",
-"severity": "MEDIUM",
-"score": 5.3,
-"ranges": [
-{
-"v": "*",
-"ee": "10.6.24"
-},
-{
-"v": "*",
-"si": "11.0.0",
-"ee": "11.4.15"
-},
-{
-"v": "*",
-"si": "11.5.0",
-"ee": "11.5.1"
-},
-{
-"v": "*",
-"se": "12.0.0",
-"ee": "12.0.1"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
-"published": "2026-12-17T21:18:06.430",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-73371|Joomla",
-"id": "CVE-2026-73371",
-"component": "Joomla",
-"source": "nvd",
-"title": "Joomla! Core - [20260808] - Improper ACL checks for batch copy actions in Joomla 4.0.0-5.4.7, 6.0.0-6.2.0 - An improper access check allows unauthorized users to perform copy batch operations on uneditable items.",
-"severity": "MEDIUM",
-"score": 5.1,
-"ranges": [
-{
-"v": "*",
-"si": "4.0.0",
-"ei": "5.4.8"
-},
-{
-"v": "*",
-"si": "6.0.0",
-"ei": "6.1.3"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-73371",
-"published": "2026-08-18T16:18:17.040",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-133073|Moodle",
-"id": "CVE-2026-133073",
-"component": "Moodle",
-"source": "nvd",
-"title": "A flaw was found in Moodle's single view grade report web service. A missing authorization check allows authenticated students to view the names of all grade items in a course, including those configured to be hidden. This vulnerability lea",
-"severity": "MEDIUM",
-"score": 4.3,
-"ranges": [
-{
-"v": "*",
-"ee": "4.5.16"
-},
-{
-"v": "*",
-"si": "5.0.0",
-"ee": "5.1.0"
-},
-{
-"v": "*",
-"se": "5.1.0",
-"ee": "5.1.9"
-},
-{
-"v": "*",
-"si": "5.2.0",
-"ee": "5.2.5"
-},
-{
-"v": "*",
-"si": "5.3.0",
-"ee": "5.3.1"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133073",
-"published": "2026-11-19T16:21:21.270",
 "aliases": [],
 "affected": null,
 "detail": "version not pinned, check",
