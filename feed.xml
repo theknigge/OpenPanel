@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom"><title>OpenPanel vulnerability feed</title><id>urn:openpanel-vulnfeed</id>
-<link href="https://openpanel.com/security/vulnerabilities/"/><updated>2026-12-26T11:44:58+00:00</updated>
+<link href="https://openpanel.com/security/vulnerabilities/"/><updated>2026-12-27T11:52:18+00:00</updated>
+<entry><id>urn:openpanel-vulnfeed:GHSA-vxc3-pg2c-9hgv|GoAccess</id><title>[LOW] GoAccess: GHSA-vxc3-pg2c-9hgv</title>
+<updated>2026-12-27T11:52:18+00:00</updated><link href="https://github.com/allinurl/goaccess/security/advisories/GHSA-vxc3-pg2c-9hgv"/><summary>vulnerable &lt;= 1.12, fixed in 1.13. JSON log parsing: a dotted key name with an array or object value desynchronises the key path, letting a visitor hide their requests&#x27; status code and bandwidth (Caddy logs)</summary></entry>
 <entry><id>urn:openpanel-vulnfeed:GHSA-76rr-9x6c-23x6|docker-mailserver</id><title>[MEDIUM] docker-mailserver: GHSA-76rr-9x6c-23x6</title>
 <updated>2026-12-25T12:19:36+00:00</updated><link href="https://github.com/docker-mailserver/docker-mailserver/security/advisories/GHSA-76rr-9x6c-23x6"/><summary>vulnerable &gt;= 10.3.0, &lt;= 18.0.0, fixed in &gt;= 18.0.1. Alias dummy account can get the password of a different account (ENABLE_QUOTAS=1)</summary></entry>
 <entry><id>urn:openpanel-vulnfeed:CVE-2026-133063|Moodle</id><title>[MEDIUM] Moodle: CVE-2026-133063</title>
@@ -599,6 +601,4 @@
 <updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-5cfh-hv76-qvwv"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. HTTP middleware rebuilds a request-target that starts with // as an absolute URI</summary></entry>
 <entry><id>urn:openpanel-vulnfeed:GHSA-476w-rjr7-28gj|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-476w-rjr7-28gj</title>
 <updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-476w-rjr7-28gj"/><summary>vulnerable &gt;= 3.2.0, &lt;= 3.8.1, fixed in 3.8.2. http middleware leaves response headers with non-canonical keys in place after an interruption</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-4hh9-mcr9-r7qf|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-4hh9-mcr9-r7qf</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-4hh9-mcr9-r7qf"/><summary>vulnerable &gt;= 3.1.0, &lt;= 3.8.1, fixed in 3.8.2. HTTP middleware sends response headers that phase 3 did not inspect</summary></entry>
 </feed>

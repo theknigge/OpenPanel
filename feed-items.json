@@ -1,5 +1,26 @@
 [
 {
+"key": "GHSA-vxc3-pg2c-9hgv|GoAccess",
+"id": "GHSA-vxc3-pg2c-9hgv",
+"aliases": [],
+"component": "GoAccess",
+"source": "ghsa",
+"title": "JSON log parsing: a dotted key name with an array or object value desynchronises the key path, letting a visitor hide their requests' status code and bandwidth (Caddy logs)",
+"severity": "LOW",
+"ranges": [
+[
+"<= 1.12",
+"1.13"
+]
+],
+"url": "https://github.com/allinurl/goaccess/security/advisories/GHSA-vxc3-pg2c-9hgv",
+"published": "2026-12-26T15:56:44Z",
+"affected": null,
+"detail": "vulnerable <= 1.12, fixed in 1.13",
+"first_seen": "2026-12-27T11:52:18+00:00",
+"status": "open"
+},
+{
 "key": "GHSA-76rr-9x6c-23x6|docker-mailserver",
 "id": "GHSA-76rr-9x6c-23x6",
 "aliases": [],
@@ -6045,27 +6066,6 @@
 "published": "2026-12-16T15:23:50Z",
 "affected": null,
 "detail": "vulnerable >= 3.2.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-4hh9-mcr9-r7qf|Coraza WAF",
-"id": "GHSA-4hh9-mcr9-r7qf",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "HTTP middleware sends response headers that phase 3 did not inspect",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.1.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-4hh9-mcr9-r7qf",
-"published": "2026-12-16T15:23:50Z",
-"affected": null,
-"detail": "vulnerable >= 3.1.0, <= 3.8.1, fixed in 3.8.2",
 "first_seen": "2026-12-22T12:46:00+00:00",
 "status": "open"
 }
