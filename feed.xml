@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom"><title>OpenPanel vulnerability feed</title><id>urn:openpanel-vulnfeed</id>
-<link href="https://openpanel.com/security/vulnerabilities/"/><updated>2026-12-29T13:37:57+00:00</updated>
+<link href="https://openpanel.com/security/vulnerabilities/"/><updated>2026-12-30T12:55:02+00:00</updated>
+<entry><id>urn:openpanel-vulnfeed:CVE-2026-111497|ghcr.io/open-webui/open-webui:main|pyarrow</id><title>[CRITICAL] ghcr.io/open-webui/open-webui:main: CVE-2026-111497</title>
+<updated>2026-12-30T12:55:02+00:00</updated><link href="https://avd.aquasec.com/nvd/cve-2026-111497"/><summary>Affects our version. pyarrow 20.0.0, fixed in 26.0.1. brotli: Out-of-Bounds Write in Google Brotli Decoder</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-p9q2-3w37-w9wr|mobile-app|minimatch</id><title>[MEDIUM] mobile-app: GHSA-p9q2-3w37-w9wr</title>
+<updated>2026-12-30T12:55:02+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-p9q2-3w37-w9wr"/><summary>Affects our version. minimatch 11.0.12, fixed in 11.0.25. minimatch: Superlinear Compile-Time CPU DoS in mergeRows via Repeated #mergeKeys Recomputation</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-2c5r-wgj8-9fr5|mobile-app|node-forge</id><title>[LOW] mobile-app: GHSA-2c5r-wgj8-9fr5</title>
+<updated>2026-12-30T12:55:02+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-2c5r-wgj8-9fr5"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.5.0. Forge: pem.decode() reads a different PEM message than other parsers</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-2j99-9xr9-8qvj|mobile-app|node-forge</id><title>[LOW] mobile-app: GHSA-2j99-9xr9-8qvj</title>
+<updated>2026-12-30T12:55:02+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-2j99-9xr9-8qvj"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.5. Forge: Incomplete PKCS#7 padding validation in RC2 decryption</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-3749-gxg9-4qm7|mobile-app|node-forge</id><title>[HIGH] mobile-app: GHSA-3749-gxg9-4qm7</title>
+<updated>2026-12-30T12:55:02+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-3749-gxg9-4qm7"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.5. Forge: X.509 name constraints bypass via the deprecated subjectAltName extension OID</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-4f2g-8g52-xpr2|mobile-app|node-forge</id><title>[HIGH] mobile-app: GHSA-4f2g-8g52-xpr2</title>
+<updated>2026-12-30T12:55:02+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-4f2g-8g52-xpr2"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.5. Forge: basicConstraints bypass via duplicate extensions in verifyCertificateChain()</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-6jp5-wpxx-g65c|mobile-app|node-forge</id><title>[HIGH] mobile-app: GHSA-6jp5-wpxx-g65c</title>
+<updated>2026-12-30T12:55:02+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-6jp5-wpxx-g65c"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.5.0. Forge: Denial of service via many signature checks in certificate chain verification</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-6pgf-8pq2-6hv6|mobile-app|node-forge</id><title>[HIGH] mobile-app: GHSA-6pgf-8pq2-6hv6</title>
+<updated>2026-12-30T12:55:02+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-6pgf-8pq2-6hv6"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.5. Forge: Denial of service via unbounded PBE iteration counts in PKCS#12 and encrypted private keys</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-7748-3pxh-4r6r|mobile-app|node-forge</id><title>[MEDIUM] mobile-app: GHSA-7748-3pxh-4r6r</title>
+<updated>2026-12-30T12:55:02+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-7748-3pxh-4r6r"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.5. Forge: TLS crash on resuming a session whose handshake did not complete</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-7v6x-962f-pq9p|mobile-app|node-forge</id><title>[HIGH] mobile-app: GHSA-7v6x-962f-pq9p</title>
+<updated>2026-12-30T12:55:02+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-7v6x-962f-pq9p"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.6. Forge: TLS certificate verification bypass when replies are processed synchronously</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-c2f4-jhh5-6jxf|mobile-app|node-forge</id><title>[MEDIUM] mobile-app: GHSA-c2f4-jhh5-6jxf</title>
+<updated>2026-12-30T12:55:02+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-c2f4-jhh5-6jxf"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.5. Forge: Prototype pollution in forge.form.serialize() via form field names</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-c8g7-6j84-27x3|mobile-app|node-forge</id><title>[LOW] mobile-app: GHSA-c8g7-6j84-27x3</title>
+<updated>2026-12-30T12:55:02+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-c8g7-6j84-27x3"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.5. Forge: ASN.1 OID arcs not validated as decimal numbers in asn1.oidToDer</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-ch2x-r546-f75q|mobile-app|node-forge</id><title>[LOW] mobile-app: GHSA-ch2x-r546-f75q</title>
+<updated>2026-12-30T12:55:02+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-ch2x-r546-f75q"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.5. Forge: Denial of service in RSA key generation with an even public exponent or an invalid key size</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-fmgx-xj44-xhxr|mobile-app|node-forge</id><title>[HIGH] mobile-app: GHSA-fmgx-xj44-xhxr</title>
+<updated>2026-12-30T12:55:02+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-fmgx-xj44-xhxr"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.5. Forge: RSA public-key operations accept keys of any size</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-fx9c-v7fv-x2gr|mobile-app|node-forge</id><title>[MEDIUM] mobile-app: GHSA-fx9c-v7fv-x2gr</title>
+<updated>2026-12-30T12:55:02+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-fx9c-v7fv-x2gr"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.5. Forge: X.509 name constraints bypass via directoryName string types</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-g43v-85q5-vxpx|mobile-app|node-forge</id><title>[HIGH] mobile-app: GHSA-g43v-85q5-vxpx</title>
+<updated>2026-12-30T12:55:02+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-g43v-85q5-vxpx"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.5.  Forge: Name constraints bypass via a trailing dot in host names in verifyCertificateChain()</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-gf9w-p28v-g2cc|mobile-app|node-forge</id><title>[MEDIUM] mobile-app: GHSA-gf9w-p28v-g2cc</title>
+<updated>2026-12-30T12:55:02+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-gf9w-p28v-g2cc"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.6. Forge: PKCS#12 and X.509 authentication bypass via ASN.1 BMPString values accepted as OCTET STRINGs</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-hvfg-x766-5wj9|mobile-app|node-forge</id><title>[HIGH] mobile-app: GHSA-hvfg-x766-5wj9</title>
+<updated>2026-12-30T12:55:02+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-hvfg-x766-5wj9"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.5. Forge: ASN.1 quadratic parsing time via BIT STRING decoding</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-m29p-c7xq-xwj3|mobile-app|node-forge</id><title>[HIGH] mobile-app: GHSA-m29p-c7xq-xwj3</title>
+<updated>2026-12-30T12:55:02+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-m29p-c7xq-xwj3"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.5. Forge: X.509 name constraints of a trust anchor not applied when the chain ends in a self-issued certificate</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-mvv2-m5qf-cfcc|mobile-app|node-forge</id><title>[MEDIUM] mobile-app: GHSA-mvv2-m5qf-cfcc</title>
+<updated>2026-12-30T12:55:02+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-mvv2-m5qf-cfcc"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.5. Forge: TLS client crash on a TLS 1.1 record shorter than the explicit IV</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-v534-89xw-5wvm|mobile-app|node-forge</id><title>[HIGH] mobile-app: GHSA-v534-89xw-5wvm</title>
+<updated>2026-12-30T12:55:02+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-v534-89xw-5wvm"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.5. Forge: Name constraints bypass via wildcard dNSNames in verifyCertificateChain()</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-w9q8-q27m-pgqx|mobile-app|node-forge</id><title>[MEDIUM] mobile-app: GHSA-w9q8-q27m-pgqx</title>
+<updated>2026-12-30T12:55:02+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-w9q8-q27m-pgqx"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.6. Forge: TLS client certificate requirement bypass via session resumption</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-wh4r-fjr5-fj52|mobile-app|node-forge</id><title>[HIGH] mobile-app: GHSA-wh4r-fjr5-fj52</title>
+<updated>2026-12-30T12:55:02+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-wh4r-fjr5-fj52"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.6. Forge: TLS server certificate verification bypass via sessions of other hosts</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-x728-49rf-gm68|mobile-app|node-forge</id><title>[MEDIUM] mobile-app: GHSA-x728-49rf-gm68</title>
+<updated>2026-12-30T12:55:02+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-x728-49rf-gm68"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.4.5. Forge: AES-GCM accepts an empty IV and reads unsupported IV types as empty</summary></entry>
 <entry><id>urn:openpanel-vulnfeed:GHSA-4f24-j528-49r3|mobile-app|node-forge</id><title>[LOW] mobile-app: GHSA-4f24-j528-49r3</title>
 <updated>2026-12-29T13:37:57+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-4f24-j528-49r3"/><summary>Affects our version. node-forge 1.4.4, fixed in 1.5.0. Forge: Certificates can be changed without invalidating their signature through another encoding</summary></entry>
 <entry><id>urn:openpanel-vulnfeed:GHSA-8vcw-c7rf-mfwq|mobile-app|node-forge</id><title>[LOW] mobile-app: GHSA-8vcw-c7rf-mfwq</title>
@@ -553,52 +601,4 @@
 <updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-h6jr-ffqg-x3gx"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. JSON body processor copies key paths with quadratic cost</summary></entry>
 <entry><id>urn:openpanel-vulnfeed:GHSA-gvqj-wf68-gqjj|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-gvqj-wf68-gqjj</title>
 <updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-gvqj-wf68-gqjj"/><summary>vulnerable &gt;= 3.8.0, &lt;= 3.8.1, fixed in 3.8.2. Multipart part with filename* is filed as a file while Go net/http reads it as a form field</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-h3h6-2x2h-533p|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-h3h6-2x2h-533p</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-h3h6-2x2h-533p"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. skip shifts to the next rule when a rule in its window was removed at run time</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-gf8v-w523-3m8g|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-gf8v-w523-3m8g</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-gf8v-w523-3m8g"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. JSON body processor rescans nested values once per enclosing level</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-gj8p-9j3j-m438|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-gj8p-9j3j-m438</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-gj8p-9j3j-m438"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. @rx patterns with non-UTF-8 byte escapes are compiled without the dotall and multiline flags</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-g553-2pgc-rw6v|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-g553-2pgc-rw6v</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-g553-2pgc-rw6v"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Opaque request target leaves REQUEST_FILENAME empty and sets no parse error</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-f93x-hc58-5f9r|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-f93x-hc58-5f9r</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-f93x-hc58-5f9r"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. REQUEST_URI keeps the scheme and host of an absolute-form request target</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-g26p-w5j7-2g8j|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-g26p-w5j7-2g8j</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-g26p-w5j7-2g8j"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Multiphase build counts &amp;ARGS and &amp;ARGS_NAMES per source instead of in total</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-f668-j86x-788r|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-f668-j86x-788r</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-f668-j86x-788r"/><summary>vulnerable &gt;= 3.7.0, &lt;= 3.8.1, fixed in 3.8.2. @rx sends patterns with braced code-point escapes to the byte matcher</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-f765-73xr-67p8|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-f765-73xr-67p8</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-f765-73xr-67p8"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Rule parser drops a trailing blank from operator arguments</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-f4pr-472q-gvj5|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-f4pr-472q-gvj5</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-f4pr-472q-gvj5"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Multipart boundary parameter read differently by other parsers is not flagged</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-f4rm-534x-hp48|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-f4rm-534x-hp48</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-f4rm-534x-hp48"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. utf8toUnicode replaces invalid and overlong UTF-8 bytes with U+FFFD</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-crm5-pjpw-px82|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-crm5-pjpw-px82</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-crm5-pjpw-px82"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. t:removeComments does not remove a comment that starts right after another one</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-cg77-q7qh-7w58|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-cg77-q7qh-7w58</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-cg77-q7qh-7w58"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Multipart boundary text inside a line is not flagged</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-cj6x-9248-qp4j|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-cj6x-9248-qp4j</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-cj6x-9248-qp4j"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. XML body processor accepts undeclared entity references without a parse error</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-99wj-4rm8-hm5q|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-99wj-4rm8-hm5q</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-99wj-4rm8-hm5q"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Collection keys that are not valid UTF-8 fold to the same lowercase key</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-cg23-cv27-838v|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-cg23-cv27-838v</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-cg23-cv27-838v"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. t:lowercase and t:uppercase rewrite non-ASCII and invalid UTF-8 bytes</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-c7fr-6q72-h2xw|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-c7fr-6q72-h2xw</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-c7fr-6q72-h2xw"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. @rx does not expand macros in its pattern</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-9833-hx75-8r3x|Coraza WAF</id><title>[HIGH] Coraza WAF: GHSA-9833-hx75-8r3x</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-9833-hx75-8r3x"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Multipart part name is lower-cased once per part header, giving quadratic CPU cost</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-9qv4-x33h-8gwq|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-9qv4-x33h-8gwq</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-9qv4-x33h-8gwq"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. A raw # in the request target hides the query string from rules</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-94qx-v882-xgh3|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-94qx-v882-xgh3</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-94qx-v882-xgh3"/><summary>vulnerable &gt;= 3.4.0, &lt;= 3.8.1, fixed in 3.8.2. OCSF audit log formatter dereferences missing match data</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-92h4-p5g8-m828|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-92h4-p5g8-m828</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-92h4-p5g8-m828"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. A backslash at the end of a quoted action value hides the actions after it</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-9275-h9m8-p6rh|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-9275-h9m8-p6rh</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-9275-h9m8-p6rh"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. HTTP middleware passes uninspected request trailers to the handler</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-8r4w-h428-g8g3|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-8r4w-h428-g8g3</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-8r4w-h428-g8g3"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. XML text split by comments or CDATA is not joined for inspection</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-8j8m-6h6g-rfcc|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-8j8m-6h6g-rfcc</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-8j8m-6h6g-rfcc"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Multipart filename parameter with non-standard spacing is not flagged</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-8f8p-rc9h-jxfx|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-8f8p-rc9h-jxfx</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-8f8p-rc9h-jxfx"/><summary>vulnerable &gt;= 3.4.0, &lt;= 3.8.1, fixed in 3.8.2. @validateSchema shares a compiled schema across transactions without locking</summary></entry>
 </feed>

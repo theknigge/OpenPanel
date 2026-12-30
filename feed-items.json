@@ -1,5 +1,414 @@
 [
 {
+"key": "CVE-2026-111497|ghcr.io/open-webui/open-webui:main|pyarrow",
+"id": "CVE-2026-111497",
+"component": "ghcr.io/open-webui/open-webui:main",
+"source": "trivy",
+"title": "brotli: Out-of-Bounds Write in Google Brotli Decoder",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "pyarrow",
+"installed": "20.0.0",
+"fixed": "26.0.1",
+"detail": "pyarrow 20.0.0, fixed in 26.0.1",
+"url": "https://avd.aquasec.com/nvd/cve-2026-111497",
+"published": "2026-10-22T14:17:37.19Z",
+"aliases": [],
+"first_seen": "2026-12-30T12:55:02+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-p9q2-3w37-w9wr|mobile-app|minimatch",
+"id": "GHSA-p9q2-3w37-w9wr",
+"aliases": [
+"CVE-2026-162207"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "minimatch: Superlinear Compile-Time CPU DoS in mergeRows via Repeated #mergeKeys Recomputation",
+"severity": "MEDIUM",
+"affected": true,
+"detail": "minimatch 11.0.12, fixed in 11.0.25",
+"url": "https://osv.dev/vulnerability/GHSA-p9q2-3w37-w9wr",
+"published": "2026-12-30T00:40:10Z",
+"first_seen": "2026-12-30T12:55:02+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-2c5r-wgj8-9fr5|mobile-app|node-forge",
+"id": "GHSA-2c5r-wgj8-9fr5",
+"aliases": [
+"CVE-2026-159085"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: pem.decode() reads a different PEM message than other parsers",
+"severity": "LOW",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.5.0",
+"url": "https://osv.dev/vulnerability/GHSA-2c5r-wgj8-9fr5",
+"published": "2026-12-30T00:50:51Z",
+"first_seen": "2026-12-30T12:55:02+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-2j99-9xr9-8qvj|mobile-app|node-forge",
+"id": "GHSA-2j99-9xr9-8qvj",
+"aliases": [
+"CVE-2026-161308"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: Incomplete PKCS#7 padding validation in RC2 decryption",
+"severity": "LOW",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.5",
+"url": "https://osv.dev/vulnerability/GHSA-2j99-9xr9-8qvj",
+"published": "2026-12-29T23:29:42Z",
+"first_seen": "2026-12-30T12:55:02+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-3749-gxg9-4qm7|mobile-app|node-forge",
+"id": "GHSA-3749-gxg9-4qm7",
+"aliases": [
+"CVE-2026-161318"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: X.509 name constraints bypass via the deprecated subjectAltName extension OID",
+"severity": "HIGH",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.5",
+"url": "https://osv.dev/vulnerability/GHSA-3749-gxg9-4qm7",
+"published": "2026-12-29T18:33:08Z",
+"first_seen": "2026-12-30T12:55:02+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-4f2g-8g52-xpr2|mobile-app|node-forge",
+"id": "GHSA-4f2g-8g52-xpr2",
+"aliases": [
+"CVE-2026-161320"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: basicConstraints bypass via duplicate extensions in verifyCertificateChain()",
+"severity": "HIGH",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.5",
+"url": "https://osv.dev/vulnerability/GHSA-4f2g-8g52-xpr2",
+"published": "2026-12-29T18:04:57Z",
+"first_seen": "2026-12-30T12:55:02+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-6jp5-wpxx-g65c|mobile-app|node-forge",
+"id": "GHSA-6jp5-wpxx-g65c",
+"aliases": [
+"CVE-2026-159083"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: Denial of service via many signature checks in certificate chain verification",
+"severity": "HIGH",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.5.0",
+"url": "https://osv.dev/vulnerability/GHSA-6jp5-wpxx-g65c",
+"published": "2026-12-30T00:49:31Z",
+"first_seen": "2026-12-30T12:55:02+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-6pgf-8pq2-6hv6|mobile-app|node-forge",
+"id": "GHSA-6pgf-8pq2-6hv6",
+"aliases": [
+"CVE-2026-161292"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: Denial of service via unbounded PBE iteration counts in PKCS#12 and encrypted private keys",
+"severity": "HIGH",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.5",
+"url": "https://osv.dev/vulnerability/GHSA-6pgf-8pq2-6hv6",
+"published": "2026-12-29T23:34:25Z",
+"first_seen": "2026-12-30T12:55:02+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-7748-3pxh-4r6r|mobile-app|node-forge",
+"id": "GHSA-7748-3pxh-4r6r",
+"aliases": [
+"CVE-2026-161314"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: TLS crash on resuming a session whose handshake did not complete",
+"severity": "MEDIUM",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.5",
+"url": "https://osv.dev/vulnerability/GHSA-7748-3pxh-4r6r",
+"published": "2026-12-29T18:47:15Z",
+"first_seen": "2026-12-30T12:55:02+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-7v6x-962f-pq9p|mobile-app|node-forge",
+"id": "GHSA-7v6x-962f-pq9p",
+"aliases": [
+"CVE-2026-161286"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: TLS certificate verification bypass when replies are processed synchronously",
+"severity": "HIGH",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.6",
+"url": "https://osv.dev/vulnerability/GHSA-7v6x-962f-pq9p",
+"published": "2026-12-30T00:45:55Z",
+"first_seen": "2026-12-30T12:55:02+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-c2f4-jhh5-6jxf|mobile-app|node-forge",
+"id": "GHSA-c2f4-jhh5-6jxf",
+"aliases": [
+"CVE-2026-161312"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: Prototype pollution in forge.form.serialize() via form field names",
+"severity": "MEDIUM",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.5",
+"url": "https://osv.dev/vulnerability/GHSA-c2f4-jhh5-6jxf",
+"published": "2026-12-29T18:48:06Z",
+"first_seen": "2026-12-30T12:55:02+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-c8g7-6j84-27x3|mobile-app|node-forge",
+"id": "GHSA-c8g7-6j84-27x3",
+"aliases": [
+"CVE-2026-161305"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: ASN.1 OID arcs not validated as decimal numbers in asn1.oidToDer",
+"severity": "LOW",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.5",
+"url": "https://osv.dev/vulnerability/GHSA-c8g7-6j84-27x3",
+"published": "2026-12-29T23:30:55Z",
+"first_seen": "2026-12-30T12:55:02+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-ch2x-r546-f75q|mobile-app|node-forge",
+"id": "GHSA-ch2x-r546-f75q",
+"aliases": [
+"CVE-2026-161306"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: Denial of service in RSA key generation with an even public exponent or an invalid key size",
+"severity": "LOW",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.5",
+"url": "https://osv.dev/vulnerability/GHSA-ch2x-r546-f75q",
+"published": "2026-12-29T23:19:58Z",
+"first_seen": "2026-12-30T12:55:02+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-fmgx-xj44-xhxr|mobile-app|node-forge",
+"id": "GHSA-fmgx-xj44-xhxr",
+"aliases": [
+"CVE-2026-161304"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: RSA public-key operations accept keys of any size",
+"severity": "HIGH",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.5",
+"url": "https://osv.dev/vulnerability/GHSA-fmgx-xj44-xhxr",
+"published": "2026-12-29T23:30:19Z",
+"first_seen": "2026-12-30T12:55:02+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-fx9c-v7fv-x2gr|mobile-app|node-forge",
+"id": "GHSA-fx9c-v7fv-x2gr",
+"aliases": [
+"CVE-2026-161317"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: X.509 name constraints bypass via directoryName string types",
+"severity": "MEDIUM",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.5",
+"url": "https://osv.dev/vulnerability/GHSA-fx9c-v7fv-x2gr",
+"published": "2026-12-29T18:38:17Z",
+"first_seen": "2026-12-30T12:55:02+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-g43v-85q5-vxpx|mobile-app|node-forge",
+"id": "GHSA-g43v-85q5-vxpx",
+"aliases": [
+"CVE-2026-161290"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": " Forge: Name constraints bypass via a trailing dot in host names in verifyCertificateChain()",
+"severity": "HIGH",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.5",
+"url": "https://osv.dev/vulnerability/GHSA-g43v-85q5-vxpx",
+"published": "2026-12-29T23:36:24Z",
+"first_seen": "2026-12-30T12:55:02+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-gf9w-p28v-g2cc|mobile-app|node-forge",
+"id": "GHSA-gf9w-p28v-g2cc",
+"aliases": [
+"CVE-2026-161285"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: PKCS#12 and X.509 authentication bypass via ASN.1 BMPString values accepted as OCTET STRINGs",
+"severity": "MEDIUM",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.6",
+"url": "https://osv.dev/vulnerability/GHSA-gf9w-p28v-g2cc",
+"published": "2026-12-30T00:48:15Z",
+"first_seen": "2026-12-30T12:55:02+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-hvfg-x766-5wj9|mobile-app|node-forge",
+"id": "GHSA-hvfg-x766-5wj9",
+"aliases": [
+"CVE-2026-161291"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: ASN.1 quadratic parsing time via BIT STRING decoding",
+"severity": "HIGH",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.5",
+"url": "https://osv.dev/vulnerability/GHSA-hvfg-x766-5wj9",
+"published": "2026-12-29T23:34:48Z",
+"first_seen": "2026-12-30T12:55:02+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-m29p-c7xq-xwj3|mobile-app|node-forge",
+"id": "GHSA-m29p-c7xq-xwj3",
+"aliases": [
+"CVE-2026-161319"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: X.509 name constraints of a trust anchor not applied when the chain ends in a self-issued certificate",
+"severity": "HIGH",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.5",
+"url": "https://osv.dev/vulnerability/GHSA-m29p-c7xq-xwj3",
+"published": "2026-12-29T18:06:34Z",
+"first_seen": "2026-12-30T12:55:02+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-mvv2-m5qf-cfcc|mobile-app|node-forge",
+"id": "GHSA-mvv2-m5qf-cfcc",
+"aliases": [
+"CVE-2026-161315"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: TLS client crash on a TLS 1.1 record shorter than the explicit IV",
+"severity": "MEDIUM",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.5",
+"url": "https://osv.dev/vulnerability/GHSA-mvv2-m5qf-cfcc",
+"published": "2026-12-29T18:43:35Z",
+"first_seen": "2026-12-30T12:55:02+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-v534-89xw-5wvm|mobile-app|node-forge",
+"id": "GHSA-v534-89xw-5wvm",
+"aliases": [
+"CVE-2026-161288"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: Name constraints bypass via wildcard dNSNames in verifyCertificateChain()",
+"severity": "HIGH",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.5",
+"url": "https://osv.dev/vulnerability/GHSA-v534-89xw-5wvm",
+"published": "2026-12-29T23:35:34Z",
+"first_seen": "2026-12-30T12:55:02+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-w9q8-q27m-pgqx|mobile-app|node-forge",
+"id": "GHSA-w9q8-q27m-pgqx",
+"aliases": [
+"CVE-2026-161283"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: TLS client certificate requirement bypass via session resumption",
+"severity": "MEDIUM",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.6",
+"url": "https://osv.dev/vulnerability/GHSA-w9q8-q27m-pgqx",
+"published": "2026-12-30T00:47:04Z",
+"first_seen": "2026-12-30T12:55:02+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-wh4r-fjr5-fj52|mobile-app|node-forge",
+"id": "GHSA-wh4r-fjr5-fj52",
+"aliases": [
+"CVE-2026-161284"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: TLS server certificate verification bypass via sessions of other hosts",
+"severity": "HIGH",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.6",
+"url": "https://osv.dev/vulnerability/GHSA-wh4r-fjr5-fj52",
+"published": "2026-12-30T00:46:16Z",
+"first_seen": "2026-12-30T12:55:02+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-x728-49rf-gm68|mobile-app|node-forge",
+"id": "GHSA-x728-49rf-gm68",
+"aliases": [
+"CVE-2026-161316"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Forge: AES-GCM accepts an empty IV and reads unsupported IV types as empty",
+"severity": "MEDIUM",
+"affected": true,
+"detail": "node-forge 1.4.4, fixed in 1.4.5",
+"url": "https://osv.dev/vulnerability/GHSA-x728-49rf-gm68",
+"published": "2026-12-29T18:40:44Z",
+"first_seen": "2026-12-30T12:55:02+00:00",
+"status": "open"
+},
+{
 "key": "GHSA-4f24-j528-49r3|mobile-app|node-forge",
 "id": "GHSA-4f24-j528-49r3",
 "aliases": [
@@ -5757,510 +6166,6 @@
 "published": "2026-12-16T15:24:08Z",
 "affected": null,
 "detail": "vulnerable >= 3.8.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-h3h6-2x2h-533p|Coraza WAF",
-"id": "GHSA-h3h6-2x2h-533p",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "skip shifts to the next rule when a rule in its window was removed at run time",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-h3h6-2x2h-533p",
-"published": "2026-12-16T15:24:08Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-gf8v-w523-3m8g|Coraza WAF",
-"id": "GHSA-gf8v-w523-3m8g",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "JSON body processor rescans nested values once per enclosing level",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-gf8v-w523-3m8g",
-"published": "2026-12-16T15:24:07Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-gj8p-9j3j-m438|Coraza WAF",
-"id": "GHSA-gj8p-9j3j-m438",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "@rx patterns with non-UTF-8 byte escapes are compiled without the dotall and multiline flags",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-gj8p-9j3j-m438",
-"published": "2026-12-16T15:24:07Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-g553-2pgc-rw6v|Coraza WAF",
-"id": "GHSA-g553-2pgc-rw6v",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "Opaque request target leaves REQUEST_FILENAME empty and sets no parse error",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-g553-2pgc-rw6v",
-"published": "2026-12-16T15:24:06Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-f93x-hc58-5f9r|Coraza WAF",
-"id": "GHSA-f93x-hc58-5f9r",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "REQUEST_URI keeps the scheme and host of an absolute-form request target",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-f93x-hc58-5f9r",
-"published": "2026-12-16T15:24:05Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-g26p-w5j7-2g8j|Coraza WAF",
-"id": "GHSA-g26p-w5j7-2g8j",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "Multiphase build counts &ARGS and &ARGS_NAMES per source instead of in total",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-g26p-w5j7-2g8j",
-"published": "2026-12-16T15:24:05Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-f668-j86x-788r|Coraza WAF",
-"id": "GHSA-f668-j86x-788r",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "@rx sends patterns with braced code-point escapes to the byte matcher",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.7.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-f668-j86x-788r",
-"published": "2026-12-16T15:24:04Z",
-"affected": null,
-"detail": "vulnerable >= 3.7.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-f765-73xr-67p8|Coraza WAF",
-"id": "GHSA-f765-73xr-67p8",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "Rule parser drops a trailing blank from operator arguments",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-f765-73xr-67p8",
-"published": "2026-12-16T15:24:04Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-f4pr-472q-gvj5|Coraza WAF",
-"id": "GHSA-f4pr-472q-gvj5",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "Multipart boundary parameter read differently by other parsers is not flagged",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-f4pr-472q-gvj5",
-"published": "2026-12-16T15:24:04Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-f4rm-534x-hp48|Coraza WAF",
-"id": "GHSA-f4rm-534x-hp48",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "utf8toUnicode replaces invalid and overlong UTF-8 bytes with U+FFFD",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-f4rm-534x-hp48",
-"published": "2026-12-16T15:24:04Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-crm5-pjpw-px82|Coraza WAF",
-"id": "GHSA-crm5-pjpw-px82",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "t:removeComments does not remove a comment that starts right after another one",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-crm5-pjpw-px82",
-"published": "2026-12-16T15:24:03Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-cg77-q7qh-7w58|Coraza WAF",
-"id": "GHSA-cg77-q7qh-7w58",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "Multipart boundary text inside a line is not flagged",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-cg77-q7qh-7w58",
-"published": "2026-12-16T15:24:02Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-cj6x-9248-qp4j|Coraza WAF",
-"id": "GHSA-cj6x-9248-qp4j",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "XML body processor accepts undeclared entity references without a parse error",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-cj6x-9248-qp4j",
-"published": "2026-12-16T15:24:02Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-99wj-4rm8-hm5q|Coraza WAF",
-"id": "GHSA-99wj-4rm8-hm5q",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "Collection keys that are not valid UTF-8 fold to the same lowercase key",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-99wj-4rm8-hm5q",
-"published": "2026-12-16T15:24:01Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-cg23-cv27-838v|Coraza WAF",
-"id": "GHSA-cg23-cv27-838v",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "t:lowercase and t:uppercase rewrite non-ASCII and invalid UTF-8 bytes",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-cg23-cv27-838v",
-"published": "2026-12-16T15:24:01Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-c7fr-6q72-h2xw|Coraza WAF",
-"id": "GHSA-c7fr-6q72-h2xw",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "@rx does not expand macros in its pattern",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-c7fr-6q72-h2xw",
-"published": "2026-12-16T15:24:01Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-9833-hx75-8r3x|Coraza WAF",
-"id": "GHSA-9833-hx75-8r3x",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "Multipart part name is lower-cased once per part header, giving quadratic CPU cost",
-"severity": "HIGH",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-9833-hx75-8r3x",
-"published": "2026-12-16T15:24:00Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-9qv4-x33h-8gwq|Coraza WAF",
-"id": "GHSA-9qv4-x33h-8gwq",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "A raw # in the request target hides the query string from rules",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-9qv4-x33h-8gwq",
-"published": "2026-12-16T15:24:00Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-94qx-v882-xgh3|Coraza WAF",
-"id": "GHSA-94qx-v882-xgh3",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "OCSF audit log formatter dereferences missing match data",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.4.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-94qx-v882-xgh3",
-"published": "2026-12-16T15:24:00Z",
-"affected": null,
-"detail": "vulnerable >= 3.4.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-92h4-p5g8-m828|Coraza WAF",
-"id": "GHSA-92h4-p5g8-m828",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "A backslash at the end of a quoted action value hides the actions after it",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-92h4-p5g8-m828",
-"published": "2026-12-16T15:23:59Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-9275-h9m8-p6rh|Coraza WAF",
-"id": "GHSA-9275-h9m8-p6rh",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "HTTP middleware passes uninspected request trailers to the handler",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-9275-h9m8-p6rh",
-"published": "2026-12-16T15:23:58Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-8r4w-h428-g8g3|Coraza WAF",
-"id": "GHSA-8r4w-h428-g8g3",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "XML text split by comments or CDATA is not joined for inspection",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-8r4w-h428-g8g3",
-"published": "2026-12-16T15:23:58Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-8j8m-6h6g-rfcc|Coraza WAF",
-"id": "GHSA-8j8m-6h6g-rfcc",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "Multipart filename parameter with non-standard spacing is not flagged",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-8j8m-6h6g-rfcc",
-"published": "2026-12-16T15:23:57Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-8f8p-rc9h-jxfx|Coraza WAF",
-"id": "GHSA-8f8p-rc9h-jxfx",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "@validateSchema shares a compiled schema across transactions without locking",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.4.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-8f8p-rc9h-jxfx",
-"published": "2026-12-16T15:23:57Z",
-"affected": null,
-"detail": "vulnerable >= 3.4.0, <= 3.8.1, fixed in 3.8.2",
 "first_seen": "2026-12-22T12:46:00+00:00",
 "status": "open"
 }
