@@ -1,6 +1,36 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom"><title>OpenPanel vulnerability feed</title><id>urn:openpanel-vulnfeed</id>
-<link href="https://openpanel.com/security/vulnerabilities/"/><updated>2026-12-30T12:55:02+00:00</updated>
+<link href="https://openpanel.com/security/vulnerabilities/"/><updated>2026-12-31T13:13:05+00:00</updated>
+<entry><id>urn:openpanel-vulnfeed:CVE-2026-146371|ghcr.io/open-webui/open-webui:main|linux-libc-dev</id><title>[CRITICAL] ghcr.io/open-webui/open-webui:main: CVE-2026-146371</title>
+<updated>2026-12-31T13:13:05+00:00</updated><link href="https://avd.aquasec.com/nvd/cve-2026-146371"/><summary>Affects our version. linux-libc-dev 6.12.122-1, fixed in 6.12.123-1. In the Linux kernel, the following vulnerability has been resolved:  n ...</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:CVE-2026-162279|huginn/huginn:latest|debug</id><title>[CRITICAL] huginn/huginn:latest: CVE-2026-162279</title>
+<updated>2026-12-31T13:13:05+00:00</updated><link href="https://avd.aquasec.com/nvd/cve-2026-162279"/><summary>Affects our version. debug 1.11.1, fixed in 1.11.2. debug: Remote debugger cookie is not checked for some kinds of clients</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:CVE-2026-162280|huginn/huginn:latest|debug</id><title>[CRITICAL] huginn/huginn:latest: CVE-2026-162280</title>
+<updated>2026-12-31T13:13:05+00:00</updated><link href="https://avd.aquasec.com/nvd/cve-2026-162280"/><summary>Affects our version. debug 1.11.1, fixed in 1.11.2. debug: Remote rdbg cookie can be bypassed by sending the unauthenticated &#x27;-&#x27; sentinel</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:CVE-2026-146371|phpmyadmin:latest|linux-libc-dev</id><title>[CRITICAL] phpmyadmin:latest: CVE-2026-146371</title>
+<updated>2026-12-31T13:13:05+00:00</updated><link href="https://avd.aquasec.com/nvd/cve-2026-146371"/><summary>Affects our version. linux-libc-dev 6.12.122-1, fixed in 6.12.123-1. In the Linux kernel, the following vulnerability has been resolved:  n ...</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:CVE-2026-146371|roundcube/roundcubemail:latest|linux-libc-dev</id><title>[CRITICAL] roundcube/roundcubemail:latest: CVE-2026-146371</title>
+<updated>2026-12-31T13:13:05+00:00</updated><link href="https://avd.aquasec.com/nvd/cve-2026-146371"/><summary>Affects our version. linux-libc-dev 6.12.122-1, fixed in 6.12.123-1. In the Linux kernel, the following vulnerability has been resolved:  n ...</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:CVE-2026-162279|ruby:3.3-slim|debug</id><title>[CRITICAL] ruby:3.3-slim: CVE-2026-162279</title>
+<updated>2026-12-31T13:13:05+00:00</updated><link href="https://avd.aquasec.com/nvd/cve-2026-162279"/><summary>Affects our version. debug 1.9.2, fixed in 1.11.2. debug: Remote debugger cookie is not checked for some kinds of clients</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:CVE-2026-162280|ruby:3.3-slim|debug</id><title>[CRITICAL] ruby:3.3-slim: CVE-2026-162280</title>
+<updated>2026-12-31T13:13:05+00:00</updated><link href="https://avd.aquasec.com/nvd/cve-2026-162280"/><summary>Affects our version. debug 1.9.2, fixed in 1.11.2. debug: Remote rdbg cookie can be bypassed by sending the unauthenticated &#x27;-&#x27; sentinel</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:CVE-2026-146371|varnish:stable|linux-libc-dev</id><title>[CRITICAL] varnish:stable: CVE-2026-146371</title>
+<updated>2026-12-31T13:13:05+00:00</updated><link href="https://avd.aquasec.com/nvd/cve-2026-146371"/><summary>Affects our version. linux-libc-dev 6.12.122-1, fixed in 6.12.123-1. In the Linux kernel, the following vulnerability has been resolved:  n ...</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-69rp-mmxg-f33g|mobile-app|@isaacs/nonrecursive-glob-match</id><title>[MEDIUM] mobile-app: GHSA-69rp-mmxg-f33g</title>
+<updated>2026-12-31T13:13:05+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-69rp-mmxg-f33g"/><summary>Affects our version. @isaacs/nonrecursive-glob-match 1.1.0, fixed in 1.1.11. minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-ph72-6qx5-m2gq|mobile-app|glob</id><title>[MEDIUM] mobile-app: GHSA-ph72-6qx5-m2gq</title>
+<updated>2026-12-31T13:13:05+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-ph72-6qx5-m2gq"/><summary>Affects our version. glob 14.0.9, fixed in 15.0.5. Glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppresses siblings</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-w4g8-mp59-hhc3|mobile-app|glob</id><title>[LOW] mobile-app: GHSA-w4g8-mp59-hhc3</title>
+<updated>2026-12-31T13:13:05+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-w4g8-mp59-hhc3"/><summary>Affects our version. glob 14.0.9, fixed in 15.0.14. Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-69rp-mmxg-f33g|mobile-app|minimatch</id><title>[MEDIUM] mobile-app: GHSA-69rp-mmxg-f33g</title>
+<updated>2026-12-31T13:13:05+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-69rp-mmxg-f33g"/><summary>Affects our version. minimatch 11.0.12, fixed in 11.0.23. minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-x3pc-7mcg-p4r2|mobile-app|minimatch</id><title>[MEDIUM] mobile-app: GHSA-x3pc-7mcg-p4r2</title>
+<updated>2026-12-31T13:13:05+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-x3pc-7mcg-p4r2"/><summary>Affects our version. minimatch 11.0.12, fixed in 11.0.14. minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-25qv-j4h4-x525|mobile-app|ws</id><title>[HIGH] mobile-app: GHSA-25qv-j4h4-x525</title>
+<updated>2026-12-31T13:13:05+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-25qv-j4h4-x525"/><summary>Affects our version. ws 7.5.15, fixed in 5.2.10, 6.2.9, 7.5.16, 8.23.4. ws: DoS via event loop blocking when parsing WebSocket frames</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-8862-65x6-997w|mobile-app|ws</id><title>[HIGH] mobile-app: GHSA-8862-65x6-997w</title>
+<updated>2026-12-31T13:13:05+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-8862-65x6-997w"/><summary>Affects our version. ws 7.5.15, fixed in 5.2.10, 6.2.9, 7.5.16, 8.23.4. ws: DoS via unaborted decompression after payload limit exceeded</summary></entry>
 <entry><id>urn:openpanel-vulnfeed:CVE-2026-111497|ghcr.io/open-webui/open-webui:main|pyarrow</id><title>[CRITICAL] ghcr.io/open-webui/open-webui:main: CVE-2026-111497</title>
 <updated>2026-12-30T12:55:02+00:00</updated><link href="https://avd.aquasec.com/nvd/cve-2026-111497"/><summary>Affects our version. pyarrow 20.0.0, fixed in 26.0.1. brotli: Out-of-Bounds Write in Google Brotli Decoder</summary></entry>
 <entry><id>urn:openpanel-vulnfeed:GHSA-p9q2-3w37-w9wr|mobile-app|minimatch</id><title>[MEDIUM] mobile-app: GHSA-p9q2-3w37-w9wr</title>
@@ -571,34 +601,4 @@
 <updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-m45q-9cg6-r8j8"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Regex keys on ARGS with capitals never match, and upper-case escapes in other regex keys are inverted</summary></entry>
 <entry><id>urn:openpanel-vulnfeed:GHSA-p5vx-cfhh-3x39|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-p5vx-cfhh-3x39</title>
 <updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-p5vx-cfhh-3x39"/><summary>vulnerable &gt;= 3.4.0, &lt;= 3.8.1, fixed in 3.8.2. Syslog audit writer over TCP lets request content form a separate syslog message</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-jpfr-2qr5-gw54|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-jpfr-2qr5-gw54</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-jpfr-2qr5-gw54"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Multiphase evaluation ignores targets added by SecRuleUpdateTargetById</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-m6g7-h3h5-f8m9|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-m6g7-h3h5-f8m9</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-m6g7-h3h5-f8m9"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Run-time target exclusions leak between concurrent transactions</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-jm7g-xc3j-9mh6|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-jm7g-xc3j-9mh6</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-jm7g-xc3j-9mh6"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Request header values keep leading and trailing white space</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-jmf7-m387-vqrx|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-jmf7-m387-vqrx</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-jmf7-m387-vqrx"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. t:normalizePath drops the trailing slash after a final dot segment</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-j6rf-42cg-5962|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-j6rf-42cg-5962</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-j6rf-42cg-5962"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Long multipart part-header line is not flagged</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-j7x2-x46f-qhcq|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-j7x2-x46f-qhcq</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-j7x2-x46f-qhcq"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. The @rx operator never sets the ninth capture group TX:9</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-j2rx-6h9q-w52p|Coraza WAF</id><title>[LOW] Coraza WAF: GHSA-j2rx-6h9q-w52p</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-j2rx-6h9q-w52p"/><summary>vulnerable &gt;= 3.4.0, &lt;= 3.8.1, fixed in 3.8.2. http middleware copies the buffered response body again on every write after a failed copy</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-hr3f-35xh-wv3h|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-hr3f-35xh-wv3h</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-hr3f-35xh-wv3h"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. XML body processor removes leading line breaks from text values</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-hc98-vpwq-5cjf|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-hc98-vpwq-5cjf</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-hc98-vpwq-5cjf"/><summary>vulnerable &gt;= 3.2.0, &lt;= 3.8.1, fixed in 3.8.2. Multiphase evaluation applies ARGS_NAMES exclusions to ARGS and the reverse</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-hxv9-gx4h-hpw4|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-hxv9-gx4h-hpw4</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-hxv9-gx4h-hpw4"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. String operators expand a multi-token macro argument once per inspected value</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-hc79-f2w8-647r|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-hc79-f2w8-647r</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-hc79-f2w8-647r"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. t:utf8toUnicode replaces invalid UTF-8 bytes with a substitute instead of keeping them</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-h7vp-j6r6-8762|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-h7vp-j6r6-8762</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-h7vp-j6r6-8762"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Multiphase evaluation reports the split ARGS halves as the matched variable name</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-g7hv-f99m-66cc|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-g7hv-f99m-66cc</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-g7hv-f99m-66cc"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. A solo allow also skips the rules of the logging phase</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-h6jr-ffqg-x3gx|Coraza WAF</id><title>[HIGH] Coraza WAF: GHSA-h6jr-ffqg-x3gx</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-h6jr-ffqg-x3gx"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. JSON body processor copies key paths with quadratic cost</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:GHSA-gvqj-wf68-gqjj|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-gvqj-wf68-gqjj</title>
-<updated>2026-12-22T12:46:00+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-gvqj-wf68-gqjj"/><summary>vulnerable &gt;= 3.8.0, &lt;= 3.8.1, fixed in 3.8.2. Multipart part with filename* is filed as a file while Go net/http reads it as a form field</summary></entry>
 </feed>

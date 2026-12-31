@@ -1,5 +1,268 @@
 [
 {
+"key": "CVE-2026-146371|ghcr.io/open-webui/open-webui:main|linux-libc-dev",
+"id": "CVE-2026-146371",
+"component": "ghcr.io/open-webui/open-webui:main",
+"source": "trivy",
+"title": "In the Linux kernel, the following vulnerability has been resolved:  n ...",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.12.122-1",
+"fixed": "6.12.123-1",
+"detail": "linux-libc-dev 6.12.122-1, fixed in 6.12.123-1",
+"url": "https://avd.aquasec.com/nvd/cve-2026-146371",
+"published": "2026-12-22T14:19:45.407Z",
+"aliases": [],
+"first_seen": "2026-12-31T13:13:05+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-162279|huginn/huginn:latest|debug",
+"id": "CVE-2026-162279",
+"component": "huginn/huginn:latest",
+"source": "trivy",
+"title": "debug: Remote debugger cookie is not checked for some kinds of clients",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "debug",
+"installed": "1.11.1",
+"fixed": "1.11.2",
+"detail": "debug 1.11.1, fixed in 1.11.2",
+"url": "https://avd.aquasec.com/nvd/cve-2026-162279",
+"published": "2026-12-29T22:19:39.913Z",
+"aliases": [],
+"first_seen": "2026-12-31T13:13:05+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-162280|huginn/huginn:latest|debug",
+"id": "CVE-2026-162280",
+"component": "huginn/huginn:latest",
+"source": "trivy",
+"title": "debug: Remote rdbg cookie can be bypassed by sending the unauthenticated '-' sentinel",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "debug",
+"installed": "1.11.1",
+"fixed": "1.11.2",
+"detail": "debug 1.11.1, fixed in 1.11.2",
+"url": "https://avd.aquasec.com/nvd/cve-2026-162280",
+"published": "2026-12-29T22:19:40.053Z",
+"aliases": [],
+"first_seen": "2026-12-31T13:13:05+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-146371|phpmyadmin:latest|linux-libc-dev",
+"id": "CVE-2026-146371",
+"component": "phpmyadmin:latest",
+"source": "trivy",
+"title": "In the Linux kernel, the following vulnerability has been resolved:  n ...",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.12.122-1",
+"fixed": "6.12.123-1",
+"detail": "linux-libc-dev 6.12.122-1, fixed in 6.12.123-1",
+"url": "https://avd.aquasec.com/nvd/cve-2026-146371",
+"published": "2026-12-22T14:19:45.407Z",
+"aliases": [],
+"first_seen": "2026-12-31T13:13:05+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-146371|roundcube/roundcubemail:latest|linux-libc-dev",
+"id": "CVE-2026-146371",
+"component": "roundcube/roundcubemail:latest",
+"source": "trivy",
+"title": "In the Linux kernel, the following vulnerability has been resolved:  n ...",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.12.122-1",
+"fixed": "6.12.123-1",
+"detail": "linux-libc-dev 6.12.122-1, fixed in 6.12.123-1",
+"url": "https://avd.aquasec.com/nvd/cve-2026-146371",
+"published": "2026-12-22T14:19:45.407Z",
+"aliases": [],
+"first_seen": "2026-12-31T13:13:05+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-162279|ruby:3.3-slim|debug",
+"id": "CVE-2026-162279",
+"component": "ruby:3.3-slim",
+"source": "trivy",
+"title": "debug: Remote debugger cookie is not checked for some kinds of clients",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "debug",
+"installed": "1.9.2",
+"fixed": "1.11.2",
+"detail": "debug 1.9.2, fixed in 1.11.2",
+"url": "https://avd.aquasec.com/nvd/cve-2026-162279",
+"published": "2026-12-29T22:19:39.913Z",
+"aliases": [],
+"first_seen": "2026-12-31T13:13:05+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-162280|ruby:3.3-slim|debug",
+"id": "CVE-2026-162280",
+"component": "ruby:3.3-slim",
+"source": "trivy",
+"title": "debug: Remote rdbg cookie can be bypassed by sending the unauthenticated '-' sentinel",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "debug",
+"installed": "1.9.2",
+"fixed": "1.11.2",
+"detail": "debug 1.9.2, fixed in 1.11.2",
+"url": "https://avd.aquasec.com/nvd/cve-2026-162280",
+"published": "2026-12-29T22:19:40.053Z",
+"aliases": [],
+"first_seen": "2026-12-31T13:13:05+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-146371|varnish:stable|linux-libc-dev",
+"id": "CVE-2026-146371",
+"component": "varnish:stable",
+"source": "trivy",
+"title": "In the Linux kernel, the following vulnerability has been resolved:  n ...",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.12.122-1",
+"fixed": "6.12.123-1",
+"detail": "linux-libc-dev 6.12.122-1, fixed in 6.12.123-1",
+"url": "https://avd.aquasec.com/nvd/cve-2026-146371",
+"published": "2026-12-22T14:19:45.407Z",
+"aliases": [],
+"first_seen": "2026-12-31T13:13:05+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-69rp-mmxg-f33g|mobile-app|@isaacs/nonrecursive-glob-match",
+"id": "GHSA-69rp-mmxg-f33g",
+"aliases": [
+"CVE-2026-162208"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns",
+"severity": "MEDIUM",
+"affected": true,
+"detail": "@isaacs/nonrecursive-glob-match 1.1.0, fixed in 1.1.11",
+"url": "https://osv.dev/vulnerability/GHSA-69rp-mmxg-f33g",
+"published": "2026-12-31T00:27:09Z",
+"first_seen": "2026-12-31T13:13:05+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-ph72-6qx5-m2gq|mobile-app|glob",
+"id": "GHSA-ph72-6qx5-m2gq",
+"aliases": [
+"CVE-2026-162270"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppresses siblings",
+"severity": "MEDIUM",
+"affected": true,
+"detail": "glob 14.0.9, fixed in 15.0.5",
+"url": "https://osv.dev/vulnerability/GHSA-ph72-6qx5-m2gq",
+"published": "2026-12-30T21:25:41Z",
+"first_seen": "2026-12-31T13:13:05+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-w4g8-mp59-hhc3|mobile-app|glob",
+"id": "GHSA-w4g8-mp59-hhc3",
+"aliases": [
+"CVE-2026-162268"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes",
+"severity": "LOW",
+"affected": true,
+"detail": "glob 14.0.9, fixed in 15.0.14",
+"url": "https://osv.dev/vulnerability/GHSA-w4g8-mp59-hhc3",
+"published": "2026-12-31T00:30:44Z",
+"first_seen": "2026-12-31T13:13:05+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-69rp-mmxg-f33g|mobile-app|minimatch",
+"id": "GHSA-69rp-mmxg-f33g",
+"aliases": [
+"CVE-2026-162208"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns",
+"severity": "MEDIUM",
+"affected": true,
+"detail": "minimatch 11.0.12, fixed in 11.0.23",
+"url": "https://osv.dev/vulnerability/GHSA-69rp-mmxg-f33g",
+"published": "2026-12-31T00:27:09Z",
+"first_seen": "2026-12-31T13:13:05+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-x3pc-7mcg-p4r2|mobile-app|minimatch",
+"id": "GHSA-x3pc-7mcg-p4r2",
+"aliases": [
+"CVE-2026-162209"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap",
+"severity": "MEDIUM",
+"affected": true,
+"detail": "minimatch 11.0.12, fixed in 11.0.14",
+"url": "https://osv.dev/vulnerability/GHSA-x3pc-7mcg-p4r2",
+"published": "2026-12-31T00:18:32Z",
+"first_seen": "2026-12-31T13:13:05+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-25qv-j4h4-x525|mobile-app|ws",
+"id": "GHSA-25qv-j4h4-x525",
+"aliases": [
+"CVE-2026-162251"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "ws: DoS via event loop blocking when parsing WebSocket frames",
+"severity": "HIGH",
+"affected": true,
+"detail": "ws 7.5.15, fixed in 5.2.10, 6.2.9, 7.5.16, 8.23.4",
+"url": "https://osv.dev/vulnerability/GHSA-25qv-j4h4-x525",
+"published": "2026-12-31T00:19:33Z",
+"first_seen": "2026-12-31T13:13:05+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-8862-65x6-997w|mobile-app|ws",
+"id": "GHSA-8862-65x6-997w",
+"aliases": [
+"CVE-2026-162250"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "ws: DoS via unaborted decompression after payload limit exceeded",
+"severity": "HIGH",
+"affected": true,
+"detail": "ws 7.5.15, fixed in 5.2.10, 6.2.9, 7.5.16, 8.23.4",
+"url": "https://osv.dev/vulnerability/GHSA-8862-65x6-997w",
+"published": "2026-12-31T00:23:09Z",
+"first_seen": "2026-12-31T13:13:05+00:00",
+"status": "open"
+},
+{
 "key": "CVE-2026-111497|ghcr.io/open-webui/open-webui:main|pyarrow",
 "id": "CVE-2026-111497",
 "component": "ghcr.io/open-webui/open-webui:main",
@@ -5851,321 +6114,6 @@
 "published": "2026-12-16T15:24:15Z",
 "affected": null,
 "detail": "vulnerable >= 3.4.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-jpfr-2qr5-gw54|Coraza WAF",
-"id": "GHSA-jpfr-2qr5-gw54",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "Multiphase evaluation ignores targets added by SecRuleUpdateTargetById",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-jpfr-2qr5-gw54",
-"published": "2026-12-16T15:24:15Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-m6g7-h3h5-f8m9|Coraza WAF",
-"id": "GHSA-m6g7-h3h5-f8m9",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "Run-time target exclusions leak between concurrent transactions",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-m6g7-h3h5-f8m9",
-"published": "2026-12-16T15:24:15Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-jm7g-xc3j-9mh6|Coraza WAF",
-"id": "GHSA-jm7g-xc3j-9mh6",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "Request header values keep leading and trailing white space",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-jm7g-xc3j-9mh6",
-"published": "2026-12-16T15:24:13Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-jmf7-m387-vqrx|Coraza WAF",
-"id": "GHSA-jmf7-m387-vqrx",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "t:normalizePath drops the trailing slash after a final dot segment",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-jmf7-m387-vqrx",
-"published": "2026-12-16T15:24:12Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-j6rf-42cg-5962|Coraza WAF",
-"id": "GHSA-j6rf-42cg-5962",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "Long multipart part-header line is not flagged",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-j6rf-42cg-5962",
-"published": "2026-12-16T15:24:12Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-j7x2-x46f-qhcq|Coraza WAF",
-"id": "GHSA-j7x2-x46f-qhcq",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "The @rx operator never sets the ninth capture group TX:9",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-j7x2-x46f-qhcq",
-"published": "2026-12-16T15:24:12Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-j2rx-6h9q-w52p|Coraza WAF",
-"id": "GHSA-j2rx-6h9q-w52p",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "http middleware copies the buffered response body again on every write after a failed copy",
-"severity": "LOW",
-"ranges": [
-[
-">= 3.4.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-j2rx-6h9q-w52p",
-"published": "2026-12-16T15:24:11Z",
-"affected": null,
-"detail": "vulnerable >= 3.4.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-hr3f-35xh-wv3h|Coraza WAF",
-"id": "GHSA-hr3f-35xh-wv3h",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "XML body processor removes leading line breaks from text values",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-hr3f-35xh-wv3h",
-"published": "2026-12-16T15:24:11Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-hc98-vpwq-5cjf|Coraza WAF",
-"id": "GHSA-hc98-vpwq-5cjf",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "Multiphase evaluation applies ARGS_NAMES exclusions to ARGS and the reverse",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.2.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-hc98-vpwq-5cjf",
-"published": "2026-12-16T15:24:11Z",
-"affected": null,
-"detail": "vulnerable >= 3.2.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-hxv9-gx4h-hpw4|Coraza WAF",
-"id": "GHSA-hxv9-gx4h-hpw4",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "String operators expand a multi-token macro argument once per inspected value",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-hxv9-gx4h-hpw4",
-"published": "2026-12-16T15:24:11Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-hc79-f2w8-647r|Coraza WAF",
-"id": "GHSA-hc79-f2w8-647r",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "t:utf8toUnicode replaces invalid UTF-8 bytes with a substitute instead of keeping them",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-hc79-f2w8-647r",
-"published": "2026-12-16T15:24:09Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-h7vp-j6r6-8762|Coraza WAF",
-"id": "GHSA-h7vp-j6r6-8762",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "Multiphase evaluation reports the split ARGS halves as the matched variable name",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-h7vp-j6r6-8762",
-"published": "2026-12-16T15:24:09Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-g7hv-f99m-66cc|Coraza WAF",
-"id": "GHSA-g7hv-f99m-66cc",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "A solo allow also skips the rules of the logging phase",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-g7hv-f99m-66cc",
-"published": "2026-12-16T15:24:08Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-h6jr-ffqg-x3gx|Coraza WAF",
-"id": "GHSA-h6jr-ffqg-x3gx",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "JSON body processor copies key paths with quadratic cost",
-"severity": "HIGH",
-"ranges": [
-[
-">= 3.0.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-h6jr-ffqg-x3gx",
-"published": "2026-12-16T15:24:08Z",
-"affected": null,
-"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
-"first_seen": "2026-12-22T12:46:00+00:00",
-"status": "open"
-},
-{
-"key": "GHSA-gvqj-wf68-gqjj|Coraza WAF",
-"id": "GHSA-gvqj-wf68-gqjj",
-"aliases": [],
-"component": "Coraza WAF",
-"source": "ghsa",
-"title": "Multipart part with filename* is filed as a file while Go net/http reads it as a form field",
-"severity": "MEDIUM",
-"ranges": [
-[
-">= 3.8.0, <= 3.8.1",
-"3.8.2"
-]
-],
-"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-gvqj-wf68-gqjj",
-"published": "2026-12-16T15:24:08Z",
-"affected": null,
-"detail": "vulnerable >= 3.8.0, <= 3.8.1, fixed in 3.8.2",
 "first_seen": "2026-12-22T12:46:00+00:00",
 "status": "open"
 }
